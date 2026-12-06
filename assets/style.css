@@ -282,8 +282,8 @@ figcaption{font-size:.85rem;color:var(--mute);margin-top:.6rem}
 .topic.noimg{grid-template-columns:1fr;padding:1.5rem 1.8rem}
 .about-grid{grid-template-columns:1fr}
 .wrap.grid2{margin-inline:auto}
-.peek{position:absolute;right:2.2rem;top:-30px;width:58px!important;aspect-ratio:auto!important;border:0!important;box-shadow:none!important;border-radius:0!important;clip-path:inset(0 0 40% 0);transition:transform .3s}
-.contact-card:hover .peek{transform:translateY(-6px)}
+.peek{position:absolute;right:2.2rem;top:-30px;width:58px!important;aspect-ratio:auto!important;border:0!important;box-shadow:none!important;border-radius:0!important;clip-path:inset(0 0 40% 0);transition:transform .3s,clip-path .3s}
+.contact-card:hover .peek{transform:translateY(-19px);clip-path:inset(0)}
 .theme{font:900 italic clamp(1.7rem,3.3vw,2.7rem)/1.12 var(--disp);font-stretch:116%;letter-spacing:-.01em;margin:0 0 1rem;max-width:15em;text-wrap:balance;
   background:var(--dusk);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .15em .08em 0}
 html[data-lang="zh"] .theme{font-style:normal;line-height:1.3;letter-spacing:.02em}
@@ -368,3 +368,5 @@ html[data-lang="zh"] .person.sm h3{font-size:1.25rem}
 .p-index .foot h2{font-size:.74rem;margin-bottom:.6em}
 @media (max-width:560px){.hero .where{white-space:normal}}
 @media (max-width:560px){html[data-lang="en"] .hero .where{white-space:nowrap;font-size:3.2vw}}
+.p-index .section.contact{padding-top:4.2rem}
+.campus-map{max-width:880px;margin:2.4rem auto 0}.campus-map figcaption{margin-top:.7rem;text-align:center;font-size:.92rem;color:var(--muted,#6b5a70)}
