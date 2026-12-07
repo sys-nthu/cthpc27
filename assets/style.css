@@ -370,3 +370,5 @@ html[data-lang="zh"] .person.sm h3{font-size:1.25rem}
 @media (max-width:560px){html[data-lang="en"] .hero .where{white-space:nowrap;font-size:3.2vw}}
 .p-index .section.contact{padding-top:4.2rem}
 .campus-map{max-width:880px;margin:2.4rem auto 0}.campus-map figcaption{margin-top:.7rem;text-align:center;font-size:.92rem;color:var(--muted,#6b5a70)}
+@media (min-width:901px){html[data-lang="zh"] .p-index .hero-grid{grid-template-columns:max-content minmax(0,1fr);gap:clamp(2rem,4.5vw,4.5rem)}}
+@media (min-width:901px){html[data-lang="zh"] .p-index .hero-logo{width:min(520px,38vw)}}
